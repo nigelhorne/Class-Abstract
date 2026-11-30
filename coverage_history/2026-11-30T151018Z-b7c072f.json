@@ -1,0 +1,259 @@
+{
+   "runs" : [
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051514.91138,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1796051508.63522,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051508.74744,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1796051508.74733,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051508.97264,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/00-load.t",
+         "start" : 1796051508.94977,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051509.23938,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/basic.t",
+         "start" : 1796051509.22645,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051509.50796,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/bypass.t",
+         "start" : 1796051509.4978,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051509.80984,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/edge_cases.t",
+         "start" : 1796051509.76614,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051510.14181,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/extended_tests.t",
+         "start" : 1796051510.11748,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051510.67594,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/function.t",
+         "start" : 1796051510.42999,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051512.80231,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/integration.t",
+         "start" : 1796051511.0967,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051513.15514,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/is_abstract.t",
+         "start" : 1796051513.14675,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051513.9529,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/locales.t",
+         "start" : 1796051513.40354,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051513.54985,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1796051513.54964,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051513.72741,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1796051513.7272,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051513.90744,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1796051513.90724,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051514.22663,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/mutant_killers.t",
+         "start" : 1796051514.21323,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051514.4944,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/override_new.t",
+         "start" : 1796051514.48662,
+         "version" : "0.04"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Stop code from making objects of a class that is only a template",
+         "dir" : "/home/runner/work/Class-Abstract/Class-Abstract",
+         "finish" : 1796051514.79466,
+         "name" : "Class-Abstract",
+         "perl" : "5.40.5",
+         "run" : "t/unit.t",
+         "start" : 1796051514.74433,
+         "version" : "0.04"
+      }
+   ],
+   "summary" : {
+      "Total" : {
+         "branch" : {
+            "covered" : 30,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 30,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 26,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 26,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 72,
+            "percentage" : 100,
+            "total" : 72
+         },
+         "subroutine" : {
+            "covered" : 18,
+            "percentage" : 100,
+            "total" : 18
+         },
+         "total" : {
+            "covered" : 146,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 146,
+            "uncoverable" : 0
+         }
+      },
+      "lib/Class/Abstract.pm" : {
+         "branch" : {
+            "covered" : 30,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 30,
+            "uncoverable" : 0
+         },
+         "condition" : {
+            "covered" : 26,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 26,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 72,
+            "percentage" : 100,
+            "total" : 72
+         },
+         "subroutine" : {
+            "covered" : 18,
+            "percentage" : 100,
+            "total" : 18
+         },
+         "total" : {
+            "covered" : 146,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 146,
+            "uncoverable" : 0
+         }
+      }
+   }
+}
